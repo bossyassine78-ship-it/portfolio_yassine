@@ -23,6 +23,7 @@ Each case documents the hypothesis, trust boundary, technical request or flow, a
 
 ## Engineering projects
 
+- **[TerraMesh](https://github.com/bossyassine78-ship-it/TerraMesh-A-3D-Terrain-Renderer-written-in-C):** a C wireframe terrain renderer with interactive rotation, height-based colours and offline image export. [View the rendered terrain](https://github.com/bossyassine78-ship-it/TerraMesh-A-3D-Terrain-Renderer-written-in-C/blob/main/docs/terrain.png).
 - **Authorization Boundary Lab:** a localhost-only Python HTTP API with deliberately vulnerable and fixed modes. Explores BOLA, broken function-level authorization, and account deletion state. Source and automated tests under [`labs/authz-lab`](labs/authz-lab/).
 - **Session Lifecycle Demo:** interactive client-side state-machine exercise.
 - **[libft](https://github.com/bossyassine78-ship-it/libft):** C memory/string/list implementation.

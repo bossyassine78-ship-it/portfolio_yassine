@@ -27,7 +27,9 @@ Each case documents the hypothesis, trust boundary, technical request or flow, a
 - **Session Lifecycle Demo:** interactive client-side state-machine exercise.
 - **[libft](https://github.com/bossyassine78-ship-it/libft):** C memory/string/list implementation.
 - **[printf_checker](https://github.com/bossyassine78-ship-it/printf_checker):** test utility for C `printf` implementations.
-- **ft_printf:** C variadic formatting implementation (work in progress, private source).
+- **[ft_printf](https://github.com/bossyassine78-ship-it/ft_printf):** variadic formatting in C, including integer, hexadecimal and pointer conversions.
+- **[get_next_line](https://github.com/bossyassine78-ship-it/Get_next_line):** buffered line reader with persistent state between calls.
+- **[push_swap](https://github.com/bossyassine78-ship-it/push_swap):** two-stack sorting with rank-based strategies and an operation benchmark.
 
 ## Run locally
 

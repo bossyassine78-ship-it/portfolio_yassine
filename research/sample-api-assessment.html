@@ -1,8 +1,24 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#10111b" name="theme-color"/><meta content="Sample security assessment of an original, fictional, localhost-only API with reproductions, evidence boundaries, fixes and regression tests." name="description"/><title>Authorization Testing Lab | YASSINE</title><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/style.css" rel="stylesheet"/><script defer="" src="../assets/app.js"></script></head><body>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#0c171f" name="theme-color"/><meta content="Sample security assessment of an original, fictional, localhost-only API with reproductions, evidence boundaries, fixes and regression tests." name="description"/><title>Authorization Testing Lab | YASSINE</title><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/style.css" rel="stylesheet"/><script defer="" src="../assets/app.js"></script>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/navigation.js"></script>
+</head><body class="reader">
 
-<header class="site-header"><div class="wrap header-inner"><a aria-label="Homepage" class="brand" href="../index.html"><span class="brand-mark">S</span><span>YASSINE<span style="color:var(--teal)">.</span></span></a><button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle">Menu ☰</button><nav class="nav" id="site-nav"><a href="../index.html#research">Research</a><a href="../index.html#field-notes">Field notes</a><a href="../index.html#projects">Projects</a><a href="../index.html#work-sample">Work sample</a></nav></div></header>
+<header class="mast">
+  <div class="mast-inner">
+    <a class="identity" href="../index.html" aria-label="Yassine El Hilal, home"><img src="../assets/favicon.svg" alt="" width="34" height="34">SHEMKAR</a>
+    <button type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+    <nav id="main-navigation" aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../notes.html">Notes</a>
+      <a href="../services.html">Services</a>
+      <a href="../contact.html">Contact</a>
+      <a href="https://github.com/bossyassine78-ship-it">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
 <main class="wrap report"><div class="report-intro"><div class="eyebrow">YASSINE / LAB ASSESSMENT / 001</div><h1>Authorization assessment: complete technical lab report.</h1><p class="article-lead">A client-facing report format, applied to a deliberately vulnerable fictional API. This page shows what was tested, the precise evidence, what it does and does not prove, and how a fix is verified.</p><div class="report-pills"><span>Python 3</span><span>HTTP API</span><span>Localhost only</span><span>3 test cases</span></div></div>
 <section class="report-summary"><div class="eyebrow">Executive summary</div><h2>Three authorization boundaries failed in vulnerable mode.</h2><p>This exercise covers object access control, role-restricted operations and credential validity after account deletion. The supplied regression suite checks these deliberately introduced defects against corrected behavior using actual local HTTP calls.</p><div class="report-stats"><div><b>03</b><span>Findings in synthetic lab</span></div><div><b>02</b><span>Mode regression tests passing</span></div><div><b>00</b><span>Real systems assessed</span></div></div><p class="report-note"><strong>Important:</strong> Risk labels describe this fictional test model only. They are not production CVSS scores, and this exercise is not evidence of a vulnerability at any real organization.</p></section>
 <section class="report-scope"><div class="eyebrow">Scope &amp; method</div><div class="report-columns"><div><h3>Tested surface</h3><p><code>127.0.0.1:8765</code> with synthetic accounts Alice, Bob and Admin; fake token strings; orders <code>4001</code> and <code>4002</code>; admin invitation endpoint.</p></div><div><h3>Testing method</h3><p>Establish a control identity, replay endpoint calls with a second identity, inspect response status and payload, change account state, then repeat in <code>--mode fixed</code>.</p></div></div><p class="report-note">No production hosts, confidential report exports, actual credentials, or third-party user information were used to build this sample.</p></section>
@@ -61,4 +77,14 @@ python3 server.py --mode vulnerable
 # stop with Ctrl+C, then
 python3 server.py --mode fixed</code></pre>
 <p>The deliverable format used here is: <strong>scope → invariant → request → response → observed behavior → realistic impact → remediation → retest.</strong> For a real assessment, severity and final conclusions would depend on verified access paths, business context and the customer’s authorization.</p><div class="actions"><a class="btn btn-primary" href="technical-authz-lab.html">See technical write-up ↗</a><a class="btn btn-secondary" href="../index.html">Back to portfolio →</a></div></section>
-</main><footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-mark">S</span>YASSINE.</a><p>Original educational lab. Explicit evidence boundaries.</p></footer></body></html>
+</main><footer class="base">
+  <div class="base-inner">
+    <a href="../index.html">© 2026 Yassine El Hilal</a>
+    <nav aria-label="Footer">
+      <a href="../index.html#about">About</a>
+      <a href="../research/index.html">Research archive</a>
+      <a href="../labs/session-lifecycle.html">Session lab</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</footer></body></html>

@@ -1,7 +1,23 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="dark" name="color-scheme"/><title>Authorization Boundaries | YASSINE</title><meta content="Original reproducible localhost API lab with BOLA, BFLA and account state authorization examples." name="description"/><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/style.css" rel="stylesheet"/><script defer="" src="../assets/app.js"></script></head>
-<body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="../index.html"><span class="brand-mark">S</span><span>YASSINE.</span></a><button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle">Menu ☰</button><nav class="nav" id="site-nav"><a href="../index.html#research">Research</a><a href="../index.html#projects">Projects</a><a href="some-of-my-losses-one-win.html">Field notes</a></nav></div></header>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="dark" name="color-scheme"/><title>Authorization Boundaries | YASSINE</title><meta content="Original reproducible localhost API lab with BOLA, BFLA and account state authorization examples." name="description"/><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/style.css" rel="stylesheet"/><script defer="" src="../assets/app.js"></script>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/navigation.js"></script>
+</head>
+<body class="reader"><header class="mast">
+  <div class="mast-inner">
+    <a class="identity" href="../index.html" aria-label="Yassine El Hilal, home"><img src="../assets/favicon.svg" alt="" width="34" height="34">SHEMKAR</a>
+    <button type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+    <nav id="main-navigation" aria-label="Main">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../notes.html">Notes</a>
+      <a href="../services.html">Services</a>
+      <a href="../contact.html">Contact</a>
+      <a href="https://github.com/bossyassine78-ship-it">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
 <main class="wrap article-layout"><article class="article"><div class="eyebrow">ORIGINAL REPRODUCIBLE LAB / 001</div><h1>Authentication isn't authorization.</h1><p class="article-lead">A deliberately broken, localhost-only Python API demonstrates three separate trust boundaries with actual HTTP requests, expected results and fixed-mode checks.</p><div class="article-meta"><span>Python 3</span><span>HTTP</span><span>Object and function authorization</span></div><div class="note">All tokens, users, requests and responses below are fictional and are generated locally. This is not a reproduction of a private program's endpoints or a claim about a real target.</div>
 <h2>01 / Object ownership (BOLA)</h2><p>Alice possesses a valid demo token. She requests Bob's order. The vulnerable implementation checks only that the token maps to an account, not that the account owns the object.</p><div class="code">GET /api/orders/4002 HTTP/1.1
 Host: 127.0.0.1:8765
@@ -40,4 +56,14 @@ python3 -m unittest -v test_lab.py
 
 # Stop the server and compare:
 python3 server.py --mode fixed</div><p>The tests automatically launch their own temporary server, so they can also run without the manually launched instance.</p><div class="actions"><a class="btn btn-primary" href="../labs/authz-lab/README.md">Read full commands →</a><a class="btn btn-secondary" href="some-of-my-losses-one-win.html">Field notes ↗</a></div>
-<p><a href="sample-api-assessment.html">Read the full structured lab assessment →</a></p></article><aside class="aside"><div class="aside-box sticky"><h3>Case coverage</h3><ul><li>Account state</li><li>Object authorization</li><li>Function authorization</li><li>Raw HTTP</li><li>Automated tests</li></ul><p>Source files are included in the site repository.</p></div></aside></main><footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-mark">S</span><span>YASSINE.</span></a><p>Evidence over claims.</p></footer></body></html>
+<p><a href="sample-api-assessment.html">Read the full structured lab assessment →</a></p></article><aside class="aside"><div class="aside-box sticky"><h3>Case coverage</h3><ul><li>Account state</li><li>Object authorization</li><li>Function authorization</li><li>Raw HTTP</li><li>Automated tests</li></ul><p>Source files are included in the site repository.</p></div></aside></main><footer class="base">
+  <div class="base-inner">
+    <a href="../index.html">© 2026 Yassine El Hilal</a>
+    <nav aria-label="Footer">
+      <a href="../index.html#about">About</a>
+      <a href="../research/index.html">Research archive</a>
+      <a href="../labs/session-lifecycle.html">Session lab</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</footer></body></html>

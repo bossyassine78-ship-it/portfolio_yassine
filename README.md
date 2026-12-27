@@ -53,6 +53,10 @@ Production targets, report IDs, private cookies or credentials, and raw traffic 
 
 ## Source layout
 
+The landing page leads with security research. Its contour illustration and interactive wireframe share the same 65 × 65 height grid as the C TerraMesh demo. The browser preview uses Canvas 2D and a keyboard-accessible rotation slider. With JavaScript disabled, the project shows a static render.
+
+The shared navigation and footer use `assets/site.css` and `assets/navigation.js`. Homepage styles and rendering live in `assets/home.css` and `assets/terrain.js`.
+
 `index.html` homepage · `research/` investigations and technical reports · `labs/` runnable exercises · `assets/` visual style and JavaScript.
 
 

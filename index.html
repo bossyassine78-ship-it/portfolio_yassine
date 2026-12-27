@@ -1,14 +1,131 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f0e8"><meta name="description" content="Yassine (Shemkar): independent application-security field notes on authentication, authorization, business logic, and systems engineering."><title>Yassine | Field Notes</title><link rel="canonical" href="https://bossyassine78-ship-it.github.io/portfolio_yassine/"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/editorial.css"></head>
-<body><header class="topbar"><div class="navline"><a href="index.html" class="logo" aria-label="Home"><span class="logo-seal">Y.</span><span>YASSINE <small>/ FIELD NOTES</small></span></a><nav aria-label="Primary navigation"><a href="notes.html">Notes</a><a href="services.html">Services</a><a href="contact.html">Contact</a><a href="https://github.com/bossyassine78-ship-it" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
-<main><section class="home-hero"><div class="home-hero-inner"><div class="eyebrow">APPLICATION SECURITY / INDEPENDENT RESEARCH</div><h1>The boundary<br>between <em>expected</em><br>and <em>actual.</em></h1><div class="hero-lower"><p>I investigate the moments when an application trusts the wrong thing: an identity changed by a session, a role checked in the wrong place, or a request that crosses an authorization boundary.</p><div class="home-signet">FIELD<br>NOTES<br><span>001—</span></div></div><div class="hero-rule"><span>YASSINE · SHEMKAR</span><span>RESEARCH / SYSTEMS / WEB</span><span>SCROLL TO READ ↓</span></div></div></section>
-<section class="index-section" id="writing"><div class="section-heading"><div><span class="eyebrow">SELECTED WRITING</span><h2>Evidence before<br><em>confidence.</em></h2></div><p>Technical stories about assumptions, experiments, and what the observations can actually support. No inflated severity scores. No manufactured wins.</p></div>
-<div class="story-list">
-<a class="story-item" href="research/authorization-field-note.html"><div class="story-number">01 / AUTHORIZATION</div><div><div class="story-meta">ORIGINAL LOCAL LAB · PYTHON / HTTP</div><h3>When a token outlives its authority</h3><p>A reproducible authorization lab exploring cross-account object access, role restrictions, and session state after account deletion. This is a fictional local test system, not a production assessment.</p><span class="story-link">Read technical investigation ↗</span></div><div class="story-date">LAB / 001</div></a>
-<a class="story-item" href="research/case-08-callback-fallback-win.html"><div class="story-number">02 / IDENTITY</div><div><div class="story-meta">RESEARCH ARCHIVE · RESOLVED</div><h3>An invalid callback that still controlled navigation</h3><p>A previously documented identity callback investigation, including the observed boundary, evidence limits, and recorded triage outcome.</p><span class="story-link">Read case study ↗</span></div><div class="story-date">CASE / 008</div></a>
-<a class="story-item" href="research/evidence-before-confidence.html"><div class="story-number">03 / FIELD NOTE</div><div><div class="story-meta">RESEARCH PROCESS</div><h3>The finding I couldn't reproduce</h3><p>A field note on missed evidence, changing test conditions, and why the boundary between an observation and a claim matters.</p><span class="story-link">Read field note ↗</span></div><div class="story-date">NOTE / 001</div></a>
-</div><a class="button-inline" href="research/index.html">Browse the research archive ↗</a>
-<p class="info-note"><strong>About the archive:</strong> Some private HackerOne investigations are being prepared as detailed editorial articles. Their original evidence and conversations remain private pending publication permission. Public research cases use sanitized reconstructions and explicitly stated limitations.</p></section>
-<section class="index-section split" id="work"><div><span class="eyebrow">WHAT I BUILD</span><h2>The test isn't finished when the endpoint responds.</h2></div><div><p>My work centres on authentication, authorization, business logic and account lifecycle. I reproduce behavior, identify assumptions, and distinguish what I observed from what I still need to prove.</p><div class="link-stack"><a href="research/sample-api-assessment.html">Authorization boundary lab report <span>↗</span></a><a href="labs/session-lifecycle.html">Interactive session-state demo <span>↗</span></a><a href="https://github.com/bossyassine78-ship-it/printf_checker" target="_blank" rel="noopener noreferrer">C printf test utility <span>↗</span></a><a href="https://github.com/bossyassine78-ship-it/libft" target="_blank" rel="noopener noreferrer">libft / systems programming <span>↗</span></a></div></div></section>
-<section class="index-section split about" id="about"><div><span class="eyebrow">THE PERSON BEHIND THE NOTES</span><h2>Curiosity.<br>Then proof.</h2></div><div><p>I'm Yassine, a Moroccan application-security researcher and systems programming student at 1337. I enjoy tracing subtle behavior across trust boundaries, especially the kind of behavior a happy-path test never notices.</p><p>I keep my misses alongside stronger investigations because evidence matters more than a perfect success story.</p><a href="https://github.com/bossyassine78-ship-it" target="_blank" rel="noopener noreferrer" class="inline-link">Explore my GitHub ↗</a> &nbsp; <a href="contact.html" class="inline-link">Discuss a project ↗</a></div></section></main>
-<footer class="foot"><div class="foot-wrap"><span>YASSINE / SECURITY RESEARCH</span><span><a href="contact.html">CONTACT ↗</a><span>Evidence, before confidence. © 2026</span></div></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c171f">
+  <title>Yassine El Hilal — Ethical Hacker &amp; Application Security Researcher</title>
+  <meta name="description" content="Independent security research by Yassine El Hilal. Read a resolved bug bounty case, explore a session lifecycle lab, and see his C projects at 1337 Khouribga.">
+  <link rel="canonical" href="https://bossyassine78-ship-it.github.io/portfolio_yassine/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yassine El Hilal — Ethical Hacker">
+  <meta property="og:description" content="Application security research, bug bounty case studies and systems programming in C.">
+  <meta property="og:url" content="https://bossyassine78-ship-it.github.io/portfolio_yassine/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/terrain.js"></script>
+
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/navigation.js"></script>
+</head>
+<body class="home">
+<header class="mast">
+  <div class="mast-inner">
+    <a class="identity" href="index.html" aria-label="Yassine El Hilal, home"><img src="assets/favicon.svg" alt="" width="34" height="34">SHEMKAR</a>
+    <button type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+    <nav id="main-navigation" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="notes.html">Notes</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://github.com/bossyassine78-ship-it">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="intro" aria-labelledby="name">
+    <canvas id="contours" aria-hidden="true"></canvas>
+    <div class="frame">
+      <p class="role">Ethical hacker</p>
+      <h1 id="name">Yassine El Hilal</h1>
+      <p class="summary">I investigate how web applications handle identity, permissions and business logic. I write about the bugs I report and the ones I couldn’t prove.</p>
+      <div class="actions">
+        <a class="primary" href="#research">Read my research <span aria-hidden="true">↓</span></a>
+        <a href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="frame block" id="research" aria-labelledby="writing">
+    <div class="section-title" id="field-notes">
+      <h2 id="writing">Security research</h2>
+      <a href="research/index.html">All 8 cases <span aria-hidden="true">→</span></a>
+    </div>
+    <a class="story" href="research/case-08-callback-fallback-win.html">
+      <span class="kind">Bug bounty <strong>Resolved</strong></span>
+      <div><h3>An open redirect in a failed sign-in</h3>
+        <p>The identity provider rejected the transaction but still sent the browser to the supplied destination. Triage reproduced the issue, and I verified the fix.</p></div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="story" href="research/evidence-before-confidence.html">
+      <span class="kind">Field note</span>
+      <div><h3>The finding I couldn’t reproduce</h3>
+        <p>I waited too long to record what I saw. By the time I came back, the conditions had changed. Here’s how I document a finding now.</p></div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="story" href="labs/session-lifecycle.html">
+      <span class="kind">Interactive lab</span>
+      <div><h3>What happens to a session after account deletion?</h3>
+        <p>Compare two ways of checking access in a fictional app. The model runs entirely in your browser.</p></div>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </a>
+    <div class="reading" id="work-sample">
+      <a href="notes.html">Field notes</a>
+      <a href="research/authorization-field-note.html">Authorization lab walkthrough</a>
+      <a href="research/sample-api-assessment.html">Sample API report</a>
+    </div>
+  </section>
+
+  <section class="engineering" id="projects" aria-labelledby="work">
+    <div class="frame block">
+      <div class="section-title">
+        <h2 id="work">Engineering projects</h2>
+        <a href="https://github.com/bossyassine78-ship-it?tab=repositories">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <article class="feature">
+        <div>
+          <p class="kind">C · SDL2</p>
+          <h3>TerraMesh</h3>
+          <p>A wireframe renderer that turns a grid of numbers into a landscape. Each number sets the height of one point. The renderer rotates the grid and draws the lines between neighbours.</p>
+          <p>The contours at the top of this page use the same height data.</p>
+          <a class="source" href="https://github.com/bossyassine78-ship-it/TerraMesh-A-3D-Terrain-Renderer-written-in-C">View source <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure>
+          <canvas id="terrain" width="1080" height="720" role="img" aria-label="Interactive wireframe of TerraMesh’s generated mountain range" hidden></canvas>
+          <img id="terrain-static" width="1080" height="720" loading="lazy" alt="TerraMesh wireframe of a generated mountain range" src="https://raw.githubusercontent.com/bossyassine78-ship-it/TerraMesh-A-3D-Terrain-Renderer-written-in-C/a688e1fa5d2d7ad6a275915329722f09b80e0e8a/docs/terrain.png">
+          <figcaption hidden>
+            <label for="rotation">Rotate terrain</label>
+            <input type="range" id="rotation" min="0" max="360" value="45" aria-describedby="angle">
+            <output id="angle" for="rotation">45°</output>
+          </figcaption>
+        </figure>
+      </article>
+      <a class="project" href="https://github.com/bossyassine78-ship-it/push_swap"><h3>push_swap</h3><p>Compare three sorting strategies by counting the moves they need on two stacks.</p><span class="arrow" aria-hidden="true">↗</span></a>
+      <a class="project" href="https://github.com/bossyassine78-ship-it/printf_checker"><h3>printf_checker</h3><p>A Python tool that compares a custom C printf with libc, byte by byte.</p><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="frame block bio" id="about" aria-labelledby="approach">
+    <h2 id="approach">About me</h2>
+    <div>
+      <p>I’m a Moroccan bug bounty hunter and a systems programming student at 1337 Khouribga, part of the 42 Network.</p>
+      <p>I’m especially interested in account changes. If someone loses a role, when does their active session lose those permissions? I trace the behavior, document what I can reproduce and retest the fix.</p>
+      <p>Working in C has taken me from memory management and sorting algorithms to my first experiments with 3D graphics. I’d like to work on software that helps people understand spatial data.</p>
+      <div class="reading"><a href="services.html">Services</a><a href="contact.html">Contact me ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer class="base">
+  <div class="base-inner">
+    <a href="index.html">© 2026 Yassine El Hilal</a>
+    <nav aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="research/index.html">Research archive</a>
+      <a href="labs/session-lifecycle.html">Session lab</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

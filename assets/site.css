@@ -1,0 +1,58 @@
+/* Shared navigation and reading styles for all three page templates. */
+:root{scroll-padding-top:20px}
+.mast,.base{background:#0c171f;color:#f8f7f2;font:500 15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:0}
+.mast{border-bottom:1px solid #2a3740;position:relative;z-index:5}
+.mast-inner,.base-inner{width:min(87%,1160px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px}
+.mast a,.base a{color:inherit;text-decoration:none}
+.mast a:hover,.base a:hover,.mast a[aria-current]{color:#efc08c}
+.mast a:focus-visible,.mast button:focus-visible,.base a:focus-visible{outline:2px solid #efc08c;outline-offset:4px}
+.mast .identity{display:inline-flex;gap:11px;align-items:center;letter-spacing:.11em;font-size:14px;font-weight:700}
+.identity img{height:34px;width:34px}
+.mast nav,.base nav{display:flex;align-items:center;gap:clamp(20px,2.6vw,42px)}
+.mast nav a{padding:10px 0}
+.mast nav a:last-child{color:#efc08c}
+.mast button{display:none;border:1px solid #63747d;border-radius:4px;background:transparent;color:inherit;font:inherit;padding:7px 14px;cursor:pointer}
+.base{border-top:1px solid #2a3740;color:#c5ced2;font-size:14px}
+.base-inner{padding:30px 0;flex-wrap:wrap}
+.base nav{flex-wrap:wrap;gap:14px 25px}
+.paper{--paper:#f8f7f2;--ink:#0c171f;--copper:#11635d;--forest:#11635d;--muted:#48575f;--line:#ccd1cd;--code:#0c171f}
+.paper :is(.subhero,.archive-hero,.service-cta) .eyebrow{color:#efc08c}
+.paper :is(.subhero,.archive-hero) em{color:#efc08c}
+.paper :is(.subhero,.archive-hero) p{color:#c3cdd1}
+.paper :is(.archive-hero,.subhero,.section-heading,.service-entry,.service-cta,.contact-intro,.thanks-block,.story-item) :is(h1,h2,h3){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.045em;font-weight:600}
+.paper .story-item h3{font-size:clamp(25px,3vw,36px)}
+.paper .info-note{background:#e9eeeb;color:#33444c}
+.paper :is(.story-meta,.story-date){color:#455a60}
+.paper .archive-hero h1,.paper .subhero h1{font-size:clamp(39px,6.3vw,87px)}
+.paper .service-entry h2{font-size:clamp(31px,4vw,48px)}
+.paper .service-cta a{background:#efc08c;border-radius:4px}
+.paper :is(.story-layout,.story-body,.field,.contact-layout>*,.story-item>*){min-width:0}
+.paper .service-cta a:hover{background:#ffdbad;color:#0c171f}
+.paper :is(.contact-layout,.story-shell,.archive-shell,.section-heading){overflow-wrap:anywhere}
+.reader{--bg:#0c171f;--panel:#14232d;--panel-2:#192c37;--ink:#f8f7f2;--muted:#c3cdd1;--line:#344753;--teal:#efc08c;--amber:#9fd9d4;--violet:#9fd9d4;--copper:#efc08c;background:var(--bg);color:var(--ink)}
+.reader::before{display:none}
+.reader :is(.case-strip>div,.case-sticky,.case-flow li,.article blockquote,.report-summary,.report-stats>div){background:#14232d;border-color:#344753;border-radius:5px}
+.reader :is(.case-strip,.case-masthead,.case-panel,.case-code,.case-pagination,.ledger-item,.case-disclaimer){border-color:#344753}
+.reader .case-strip{background:#344753;border-radius:5px}
+.reader .case-code{border-left-color:#9fd9d4;background:#071018;border-radius:4px}
+.reader :is(.case-main,.case-columns,.article,.article-layout>*,.report-columns>*){min-width:0;overflow-wrap:anywhere}
+.reader :is(.case-lead,.case-panel p,.article .article-lead){color:#c3cdd1}
+.reader h1{overflow-wrap:anywhere}
+@media(max-width:760px){
+  .mast-inner,.base-inner{width:89%}
+  .mast-inner{min-height:66px;flex-wrap:wrap;gap:0;padding:14px 0}
+  .mast nav{width:100%;flex-wrap:wrap;gap:0 18px;font-size:14px}
+  .mast.ready button{display:inline-block}
+  .mast.ready nav{display:none}
+  .mast.ready button[aria-expanded=true]+nav{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:14px}
+  .mast.ready nav a{padding:13px 0;border-top:1px solid #33404a}
+  .reader .case-columns{grid-template-columns:minmax(0,1fr)}
+  .reader .case-masthead h1,.reader .article h1{font-size:clamp(35px,8vw,58px)}
+  .reader .case-aside{order:1}
+  .reader .ledger-item{width:100%}
+  .paper .story-item{grid-template-columns:minmax(0,1fr)}
+  .paper .story-date{display:none}
+  .paper .story-head h1{font-size:clamp(36px,10vw,48px)}
+  .paper .service-cta a{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

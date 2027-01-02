@@ -62,6 +62,10 @@ The shared navigation and footer use `assets/site.css` and `assets/navigation.js
 
 ## Contact & services
 
-The public site includes `notes.html`, `services.html` and `contact.html` with the editorial design. The contact form is plain HTML, posting to FormSubmit. FormSubmit requires a **one-time destination-email confirmation** after the first submission before email notifications start. The target address is present in the public HTML source. It can later be replaced with FormSubmit's random alias to avoid exposing the email in markup. Keep CAPTCHA on to reduce bot spam.
+The contact page posts to [Web3Forms](https://docs.web3forms.com/getting-started/installation). Set the hidden `access_key` in `contact.html` to the public form ID from the verified recipient's dashboard. Use only the public form ID here. Never commit dashboard credentials.
+
+Without an ID or JavaScript the page offers direct email. With the form enabled, `assets/contact.js` opens the confirmation page only after a successful HTTP response with `success: true`. If delivery is uncertain, the visitor can retry or copy the message and email it directly.
+
+After a recipient change, submit one labelled test through the published page and check the destination inbox and reply address. An API success response confirms acceptance by the provider, not arrival in the inbox.
 
 Do **not** commit private bounty report exports, screenshots, attachments, credentials, session tokens, or original program-specific evidence to this public repository. Deleting files from the branch does not erase old Git history; any past exposure requires a separate history-remediation assessment.

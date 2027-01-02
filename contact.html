@@ -1,6 +1,7 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c171f"><meta name="description" content="Contact Yassine about scoped web application QA, API security and regression testing. Send a project inquiry using the contact form."><title>Contact | Yassine</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/editorial.css"><link rel="stylesheet" href="assets/editorial-pages.css">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c171f"><meta name="description" content="Contact Yassine about scoped web application QA, API security and regression testing."><title>Contact | Yassine</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/editorial.css"><link rel="stylesheet" href="assets/editorial-pages.css">
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/navigation.js"></script>
+  <script defer src="assets/contact.js"></script>
 </head><body class="paper"><header class="mast">
   <div class="mast-inner">
     <a class="identity" href="index.html" aria-label="Yassine El Hilal, home"><img src="assets/favicon.svg" alt="" width="34" height="34">SHEMKAR</a>
@@ -15,23 +16,75 @@
     </nav>
   </div>
 </header>
-<main><section class="subhero"><div class="subhero-inner"><h1>Get in touch</h1><p>For a project, a research question or a collaboration, send me a short note.</p></div></section>
-<div class="contact-layout"><div class="contact-intro"><h2>Project enquiries</h2><p>Tell me what you’re building, which workflow you want checked and what a useful result would look like.</p>
-<div class="contact-aside"><span class="eyebrow">EMAIL ME DIRECTLY</span><p><a href="mailto:osint78@proton.me?subject=Project%20inquiry%20%E2%80%94%20Yassine%20portfolio">osint78@proton.me <span aria-hidden="true">↗</span></a></p><small>Click the address to open a draft or copy it into your email app. You can also use the form without an account.</small></div>
-<div class="contact-aside"><span class="eyebrow">BEFORE YOU SEND</span><p class="section-note">Please don't include passwords, access tokens, live customer data, or confidential bug bounty reports. We can agree on a secure handoff if the project requires sensitive material.</p></div></div>
-<form class="contact-form" action="https://formsubmit.co/osint78@proton.me" method="POST" target="_blank" rel="noopener" accept-charset="UTF-8">
-<input type="hidden" name="_subject" value="New project enquiry | Yassine portfolio">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_url" value="https://bossyassine78-ship-it.github.io/portfolio_yassine/contact.html">
-<input type="hidden" name="_next" value="https://bossyassine78-ship-it.github.io/portfolio_yassine/thank-you.html">
-<div class="trap-field" aria-hidden="true"><label for="contact-website">Leave this empty</label><input type="text" id="contact-website" name="_honey" tabindex="-1" autocomplete="off"></div>
-<div class="two-fields"><div class="field"><label for="client-name">Your name *</label><input type="text" id="client-name" name="name" maxlength="120" autocomplete="name" placeholder="How should I address you?" required></div><div class="field"><label for="client-email">Email address *</label><input type="email" id="client-email" name="email" maxlength="254" autocomplete="email" placeholder="you@company.com" required></div></div>
-<div class="field"><label for="project-service">What do you need help with? *</label><select id="project-service" name="service" required><option value="" selected disabled>Select a focus</option><option value="Pre-launch workflow review">Pre-launch workflow review</option><option value="Account and access-control review">Account and access-control review</option><option value="API regression testing">API regression testing</option><option value="Collaboration or other question">Collaboration / something else</option></select></div>
-<div class="field"><label for="project-website">Product or company website (optional)</label><input id="project-website" name="website" type="url" maxlength="500" placeholder="https://example.com" inputmode="url"></div>
-<div class="field"><label for="project-message">Tell me about the project *</label><textarea id="project-message" name="message" minlength="20" maxlength="4000" required placeholder="What does your product do? What should be tested? Is there a staging environment and an approximate deadline?"></textarea></div>
-<p class="policy">By sending this form, you agree that your submitted contact details and message are processed by FormSubmit for email delivery. Do not include credentials or sensitive customer information.</p>
-<div class="submit-row"><button type="submit">Send project inquiry ↗</button><p>FormSubmit opens in a new tab. If the form fails, email <a href="mailto:osint78@proton.me?subject=Project%20inquiry%20%E2%80%94%20Yassine%20portfolio"><strong>osint78@proton.me</strong></a>.</p></div>
-</form></div></main><footer class="base">
+
+<main>
+  <section class="subhero">
+    <div class="subhero-inner">
+      <h1>Get in touch</h1>
+      <p>For a project, a research question or a collaboration, send me a short note.</p>
+    </div>
+  </section>
+  <div class="contact-layout">
+    <div class="contact-intro">
+      <h2>Project enquiries</h2>
+      <p>Tell me what you’re building, which workflow you want checked and what a useful result would look like.</p>
+      <div class="contact-aside">
+        <span class="eyebrow">EMAIL ME DIRECTLY</span>
+        <p><a href="mailto:osint78@proton.me?subject=Project%20inquiry%20%E2%80%94%20Yassine%20portfolio">osint78@proton.me <span aria-hidden="true">↗</span></a></p>
+        <small>Click the address to open a draft or copy it into your email app.</small>
+      </div>
+    </div>
+    <div>
+      <div class="contact-intro">
+        <span class="eyebrow">BEFORE YOU SEND</span>
+        <p>Please leave out passwords, access tokens, customer data and confidential bug bounty reports. We can agree on a secure way to share sensitive details later.</p>
+      </div>
+      <div id="contact-panel" hidden>
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="post" accept-charset="UTF-8">
+          <input type="hidden" name="access_key" value="">
+          <input type="hidden" name="subject" value="New project enquiry | Yassine portfolio">
+          <input type="hidden" name="from_name" value="Yassine portfolio">
+          <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+          <div class="two-fields">
+            <div class="field">
+              <label for="client-name">Your name *</label>
+              <input type="text" id="client-name" name="name" maxlength="120" autocomplete="name" placeholder="How should I address you?" required>
+            </div>
+            <div class="field">
+              <label for="client-email">Email address *</label>
+              <input type="email" id="client-email" name="email" maxlength="254" autocomplete="email" placeholder="you@company.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="project-service">What do you need help with? *</label>
+            <select id="project-service" name="service" required>
+              <option value="" selected disabled>Select a focus</option>
+              <option>Pre-launch workflow review</option>
+              <option>Account and access-control review</option>
+              <option>API regression testing</option>
+              <option value="Collaboration or other question">Collaboration / something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="project-website">Product or company website (optional)</label>
+            <input id="project-website" name="website" type="url" maxlength="500" placeholder="https://example.com" inputmode="url">
+          </div>
+          <div class="field">
+            <label for="project-message">Tell me about the project *</label>
+            <textarea id="project-message" name="message" minlength="20" maxlength="4000" required placeholder="What does your product do? What should be tested? Is there a staging environment and an approximate deadline?"></textarea>
+          </div>
+          <p class="policy">By submitting, you agree that <a href="https://web3forms.com/privacy"><u>Web3Forms</u></a> processes and stores your details and message to deliver this enquiry.</p>
+          <div class="submit-row">
+            <button type="submit">Send project enquiry ↗</button>
+            <p>Prefer email? <a href="mailto:osint78@proton.me?subject=Project%20inquiry%20%E2%80%94%20Yassine%20portfolio"><strong>osint78@proton.me</strong></a></p>
+          </div>
+          <p class="policy" role="status" aria-live="polite" aria-atomic="true"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="base">
   <div class="base-inner">
     <a href="index.html">© 2026 Yassine El Hilal</a>
     <nav aria-label="Footer">
